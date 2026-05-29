@@ -3,6 +3,8 @@ import { defineNuxtConfig } from "nuxt/config";
 const AUTH_TOKEN = "mealie.access_token";
 
 export default defineNuxtConfig({
+  vite:{server:{allowedHosts:true}},
+  vite:{server:{allowedHosts:true}},
   // Global page headers: https://go.nuxtjs.dev/config-head
   // target: "static",
 
@@ -86,22 +88,22 @@ export default defineNuxtConfig({
       useDark: Boolean(process.env.THEME_USE_DARK) || false,
       themes: {
         dark: {
-          primary: process.env.THEME_DARK_PRIMARY || "#E58325",
+          primary: process.env.THEME_DARK_PRIMARY || "#C0392B",
           accent: process.env.THEME_DARK_ACCENT || "#007A99",
-          secondary: process.env.THEME_DARK_SECONDARY || "#973542",
+          secondary: process.env.THEME_DARK_SECONDARY || "#7B1C2E",
           success: process.env.THEME_DARK_SUCCESS || "#43A047",
           info: process.env.THEME_DARK_INFO || "#1976d2",
-          warning: process.env.THEME_DARK_WARNING || "#FF6D00",
+          warning: process.env.THEME_DARK_WARNING || "#E53935",
           error: process.env.THEME_DARK_ERROR || "#EF5350",
           background: "#1E1E1E",
         },
         light: {
-          primary: process.env.THEME_LIGHT_PRIMARY || "#E58325",
+          primary: process.env.THEME_LIGHT_PRIMARY || "#C0392B",
           accent: process.env.THEME_LIGHT_ACCENT || "#007A99",
-          secondary: process.env.THEME_LIGHT_SECONDARY || "#973542",
+          secondary: process.env.THEME_LIGHT_SECONDARY || "#7B1C2E",
           success: process.env.THEME_LIGHT_SUCCESS || "#43A047",
           info: process.env.THEME_LIGHT_INFO || "#1976d2",
-          warning: process.env.THEME_LIGHT_WARNING || "#FF6D00",
+          warning: process.env.THEME_LIGHT_WARNING || "#E53935",
           error: process.env.THEME_LIGHT_ERROR || "#EF5350",
         },
       },
