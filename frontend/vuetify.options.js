@@ -20,21 +20,21 @@ export default {
     // This config doesn't do anything.
     themes: {
       dark: {
-        primary: "#E58325",
+        primary: "#C0392B",
         accent: "#007A99",
-        secondary: "#973542",
+        secondary: "#7B1C2E",
         success: "#43A047",
         info: "#1976d2",
-        warning: "#FF6D00",
+        warning: "#E53935",
         error: "#EF5350",
       },
       light: {
-        primary: "#E58325",
+        primary: "#C0392B",
         accent: "#007A99",
-        secondary: "#973542",
+        secondary: "#7B1C2E",
         success: "#43A047",
         info: "#1976d2",
-        warning: "#FF6D00",
+        warning: "#E53935",
         error: "#EF5350",
       },
     },
